@@ -1,0 +1,7 @@
+para serguridad del token se crea en SecurityFilterChain
+.csrf(csfr -> csfr.disable())
+
+se quita en UserDetailsService
+withDefaultPasswordEncoder()
+se pone
+User.builder()
